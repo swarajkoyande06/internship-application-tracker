@@ -48,6 +48,7 @@ export const AuthProvider = ({ children }) => {
     const { token, user } = response.data;
 
     localStorage.setItem("token", token);
+    API.defaults.headers.common["Authorization"] = `Bearer ${token}`;
     setToken(token);
     setUser(user);
 
