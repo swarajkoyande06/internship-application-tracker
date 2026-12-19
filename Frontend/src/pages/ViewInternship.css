@@ -1,0 +1,139 @@
+.view-page {
+  min-height: 100vh;
+  background: var(--background);
+  padding: 45px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.view-container {
+  width: 100%;
+  max-width: 800px;
+  background: var(--surface);
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.view-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.view-header h1 {
+  color: var(--text);
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.view-header p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.view-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.detail-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.detail-group p {
+  margin: 0;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.detail-notes {
+  background: var(--background);
+  padding: 16px;
+  border-radius: 8px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  min-height: 100px;
+}
+
+.detail-group:last-child {
+  grid-column: 1 / -1;
+}
+
+.view-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.view-actions button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.view-actions button:hover {
+  background: var(--primary-hover);
+}
+
+.view-actions button:last-child {
+  background: #e2e8f0;
+  color: var(--text);
+}
+
+.view-actions button:last-child:hover {
+  background: #cbd5e1;
+}
+
+@media (max-width: 600px) {
+  .view-page {
+    padding: 20px 14px;
+  }
+
+  .view-container {
+    padding: 22px 18px;
+  }
+
+  .view-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .view-details {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .detail-group:last-child {
+    grid-column: auto;
+  }
+
+  .view-actions {
+    flex-direction: column;
+  }
+
+  .view-actions button {
+    width: 100%;
+  }
+}
