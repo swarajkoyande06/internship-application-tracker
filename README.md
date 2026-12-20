@@ -186,7 +186,7 @@ Make sure the following are installed:
 
 ```bash
 git clone https://github.com/swarajkoyande06/internship-application-tracker.git
-cd internship-applicationtracker
+cd internship-application-tracker
 ```
 
 ### 2. Backend setup
